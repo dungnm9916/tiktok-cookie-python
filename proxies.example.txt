@@ -1,0 +1,3 @@
+# Copy to proxies.txt and replace with your proxy credentials, one per line.
+# HOST:PORT:USER:PASS
+# http://USER:PASSWORD@HOST:PORT

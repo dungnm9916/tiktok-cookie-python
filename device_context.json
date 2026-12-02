@@ -1,0 +1,91 @@
+{
+  "base": "https://oec22-normal-alisg.tiktokv.com",
+  "query": {
+    "device_platform": "android",
+    "os": "android",
+    "ssmix": "a",
+    "_rticket": "1795092539798",
+    "channel": "googleplay",
+    "aid": "1233",
+    "app_name": "musical_ly",
+    "version_code": "470104",
+    "version_name": "47.1.4",
+    "manifest_version_code": "2024701040",
+    "update_version_code": "2024701040",
+    "ab_version": "47.1.4",
+    "resolution": "1440*2904",
+    "dpi": "560",
+    "device_type": "XQ-CT72",
+    "device_brand": "Sony",
+    "language": "vi",
+    "os_api": "32",
+    "os_version": "12",
+    "ac": "wifi",
+    "is_pad": "0",
+    "current_region": "TH",
+    "app_type": "normal",
+    "sys_region": "VN",
+    "last_install_time": "1795081794",
+    "mcc_mnc": "52047",
+    "timezone_name": "Asia/Ho_Chi_Minh",
+    "residence": "VN",
+    "app_language": "vi",
+    "timezone_offset": "25200",
+    "host_abi": "arm64-v8a",
+    "locale": "vi-VN",
+    "content_language": "vi,",
+    "ac2": "wifi",
+    "uoo": "1",
+    "op_region": "VN",
+    "build_number": "47.1.4",
+    "region": "VN",
+    "ts": "1795092538",
+    "iid": "7709817505115866887",
+    "device_id": "7709816088464655879"
+  },
+  "order_initial_body": {
+    "fe_version": "2",
+    "page_size": 10,
+    "container_type": "mall",
+    "request_type": "init_data",
+    "tab": 0,
+    "filter_info": {}
+  },
+  "order_page_body": {
+    "fe_version": "2",
+    "page_size": 10,
+    "container_type": "mall",
+    "tab": 0,
+    "request_type": "load_more_data",
+    "filter_info": {}
+  },
+  "order_detail_body": {
+    "fe_version": "1",
+    "request_type": "init_data"
+  },
+  "voucher_query": {
+    "1": {
+      "status": "1",
+      "voucher_channel_type": "1",
+      "count": "6",
+      "offset": "0",
+      "request_tag_from": "h5"
+    },
+    "2": {
+      "status": "2",
+      "offset": "0",
+      "count": "10",
+      "voucher_filter_type": "0",
+      "voucher_page_version": "1",
+      "request_tag_from": "h5"
+    },
+    "3": {
+      "status": "3",
+      "offset": "0",
+      "count": "10",
+      "voucher_filter_type": "0",
+      "voucher_page_version": "1",
+      "request_tag_from": "h5"
+    }
+  }
+}
